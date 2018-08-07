@@ -11,6 +11,23 @@
  */
 
 ```
+или
+```
+/**
+ * Brief description of method
+ * @pre
+ *    Any preconditions that this method requires
+ * @post
+ *    Any postconditions that result because of this method
+ * @param [0, n-1] paramName
+ *    Brief description of parameter
+ * @return
+ *    Brief description of return value
+ * @throw
+ *    An EXPLICIT throw specification - including which guarantee it offers (basic, strong, nothrow)
+ *    and WHY the various exceptions may be thrown.
+ */
+```
 * Комментарии к переменным можно снабжать однострочными комментариями, желательно на строке, предшествующей определению переменной
 * Каждый модуль должен снабжаться заголовочным файлом с набором данных, которые отображают, что можно использовать в других модулях (открытые прототипы и структуры)
 * Отступы (indents) должны иметь размер 4 пробела (не табуляция) [редакторы могут заменять нажатие Tab на необходимый отступ]
